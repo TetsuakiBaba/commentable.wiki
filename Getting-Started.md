@@ -2,7 +2,7 @@
 1. https://bbcommentable.herokuapp.com/ にアクセスして，リアクションやコメントを送るだけ
 
 # 発表する場合
-1. [macOS用アプリケーション](https://github.com/TetsuakiBaba/commentable/releases/tag/v1.0)をダウンロードして，インストール，起動してください．
+1. [macOS用アプリケーション](https://github.com/TetsuakiBaba/commentable/releases/tag/v1.0)をダウンロードして，起動してください．
 2. https://bbcommentable.herokuapp.com/ にアクセスして，リアクションボタンが画面上（primary display）に表示されればOKです．
 3. ZOOM等のアプリケーションでデスクトップ（primary display）を共有してプレゼンテーションを開始してください．このとき音声共有にチェックを入れるのを忘れずに．
 
