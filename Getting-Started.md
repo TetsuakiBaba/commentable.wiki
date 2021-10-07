@@ -5,3 +5,7 @@
 1. [macOS用アプリケーション](https://github.com/TetsuakiBaba/commentable/releases/tag/v1.0)をダウンロードして，インストール，起動してください．
 2. https://bbcommentable.herokuapp.com/ にアクセスして，リアクションボタンが画面上（primary display）に表示されればOKです．
 3. ZOOM等のアプリケーションでデスクトップ（primary display）を共有してプレゼンテーションを開始してください．このとき音声共有にチェックを入れるのを忘れずに．
+
+### 注意事項
+* Commentable-Viewerはprimary displayに対して全画面かつマウス入力を受け付けない状態で起動します．
+* 終了する場合はタスクトレイにあるCommentable-Viewerのアイコンから quit を選んでください．
